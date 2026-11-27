@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: zmeyka
+    runtime: node
+    region: oregon
+    plan: free
+    buildCommand: "true"
+    startCommand: node src/server.js
+    healthCheckPath: /
